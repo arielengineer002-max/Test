@@ -1,0 +1,92 @@
+
+.wpstream_archive_header_holder{
+    background-size: cover;
+    background-position: center center;
+    height: 300px;
+    position: relative;
+
+    p{
+        font-size: 15px;
+        line-height: 1.6em;
+    }
+    .wpstream_archive_header_title_wrapper{
+        width: 1350px;
+        margin: 0px auto;
+        position: relative;
+        z-index: 10;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: flex-start;
+      
+        color: var(--wpstream-blog-post-unit-card-title-color, var(--bs-body-color));
+
+    }
+    .wpstream_player_container_gradient {
+        background: var(--dark-ui-overlay, linear-gradient(0deg, rgb(6, 2, 18) 0%, rgba(6, 2, 18, 0.4) 100%));
+    }
+}
+
+.page-for-header-type-2{
+    .wpstream_archive_header_holder
+    {
+        grid-column: 2;
+        margin-top: 115px;
+        border-radius: 8px;
+        color:$anti-flash-white; 
+        margin-right: 10px;
+    }
+}
+
+
+.archive  .site-content.container.mt-5 {
+    margin-top: 0px !important;
+}
+
+.wpstream-grid-container{
+    .wpstream-video-card-unit {
+        margin-bottom: 30px;
+    }
+
+    #wpstream-pills-tab-archive{
+        padding: 0px 15px 15px 15px;
+    }
+}
+
+.search-results{
+       .wpstream-video-card-unit {
+        margin-bottom: 30px;
+    }
+
+}
+
+
+.author {
+    .wpstream_archive_header_holder{
+        .wpstream_archive_header_title_wrapper {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            align-content: center;
+            justify-content: flex-start;
+            gap: 30px;
+            align-items: center;
+        }
+        #profile-image{
+            width: 150px;
+            height: 150px;
+        }
+        .wpstream-theme-author-details{
+            gap: 10px;
+            display: flex;
+            flex-direction: column;
+            color: var(--wpstream-blog-post-unit-card-title-color, var(--bs-body-color));
+        }   
+
+        h1{ 
+            font-size: 25px;
+            margin-bottom: 0px;
+        }
+    }
+}

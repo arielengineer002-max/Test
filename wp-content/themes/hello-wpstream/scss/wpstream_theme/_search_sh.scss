@@ -1,0 +1,36 @@
+.wpstream-theme-search-form{
+   display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    
+    .wpstream_dropdown_select .btn-secondary {
+        padding: 9px 15px;
+        min-width: 130px;
+        background-color: var(--wpstream-eerie-black);
+    }
+    .agent_submit_class_elementor {
+        width: auto;
+        margin: 0;
+        padding: 10px 30px;
+    }
+    
+ 
+    .dropdown-toggle::after{
+        position: absolute;
+        right: 10px;
+        left:auto;
+        top: 50%;
+        margin-top: -12px;
+    }
+    .search-field {
+        border-radius: 20px;
+        border: 1px solid var(--wpstream-header-search-border-color-default);
+        background-color: var(--wpstream-eerie-black)!important;
+        padding: 9px 16px;
+        //color: $anti-flash-white;
+    }
+}

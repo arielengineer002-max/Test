@@ -1,0 +1,90 @@
+/*
+Style for customizer
+*/
+
+#customize-theme-controls {
+
+  .customize-pane-parent {
+    padding: 0 15px;
+    background-color: #e6e9ec;
+    color: #6c7781;
+  }
+
+  .wpstream-group-wrapper {
+    margin-bottom: 20px;
+
+    h4 {
+      margin-bottom: 10px;
+      font-size: 13px;
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+  }
+
+  .wpstream-customizer-group {
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .accordion-section-title-icon {
+    width: 18px;
+    height: 18px;
+    margin-left: 10px;
+
+    svg {
+      fill: #a4afb7;
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  #accordion-section-themes {
+    margin: 0 -15px;
+  }
+
+  li.control-section {
+    &:not(:last-child) {
+      border-bottom: 10px solid #dcdcde;
+    }
+
+    .accordion-section-title {
+      border-left: none;
+      transition: none;
+      border-bottom: none;
+      color: #6d7882;
+      display: flex;
+      align-items: center;
+
+      &:after {
+        content: none;
+        display: none;
+      }
+
+      &:focus,
+      &:hover {
+        color: #6d7882;
+        background: rgba(255, 255, 255, .8) !important;
+      }
+    }
+  }
+
+
+  .control-panel-themes {
+    border-bottom: none;
+
+
+    & > .accordion-section-title,
+    & > .accordion-section-title:hover {
+      cursor: default;
+      background: #fff;
+      color: #50575e;
+      border-top: 1px solid #dcdcde;
+      border-bottom: 1px solid #dcdcde;
+      border-left: none;
+      border-right: none;
+      margin: 0 0 15px;
+      padding-right: 100px;
+    }
+  }
+}
+

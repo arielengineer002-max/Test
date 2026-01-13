@@ -1,0 +1,30 @@
+@media only screen and (max-width: 1200px) {
+  .navbar-nav {
+    .nav-item {
+      .nav-link {
+        padding: 15px;
+      }
+    }
+  }
+
+  .wpstream-theme-top-search {
+    position: static;
+    transform: unset;
+    margin-top: 20px;
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  &.header-3 {
+    .wpstream-theme-top-search {
+      position: fixed !important;
+      transform: unset;
+      width: 100vw !important;
+      max-width: 100vh;
+      margin: 0;
+      left: 0 !important;
+      right: 0;
+      top: 115px !important;
+    }
+  }
+}

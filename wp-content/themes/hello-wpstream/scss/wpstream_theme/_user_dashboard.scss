@@ -1,0 +1,233 @@
+.wpstream-offcanvas {
+  background-color: var(--dark-grey);
+}
+
+.wpstream-offcanvas-body-menu {
+    padding: 0;
+    display: flex;
+    align-items: flex-start;
+    align-content: flex-start;
+    flex-wrap: wrap;
+}
+
+.wpstream-offcanvas-header {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+
+.login_register_forgot_wrapper {
+    padding: 60px 30px;
+}
+
+.wpstream-offcanvas-title {
+
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.my-offcanvas-account {
+  width: 100%;
+
+  .wpstream-theme_register_form,
+  .wpstream-theme_login_form {
+    .form-control {
+      margin-bottom: 16px;
+    }
+  }
+}
+
+.wpstream-theme_login-div-title-topbar,
+.wpstream-theme_register-div-title,
+.wpstream-theme_forgot-div-title {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+    margin: 0 auto 0px auto;
+
+}
+
+.wpstream-theme_register_link,
+.wpstream-theme_forgot_pass_link,
+.wpstream-theme_login_link {
+  color: var(--argintinian-blue);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid var(--wpstream-line-color-form);
+    background-color: var(--wpstream-back-color-form);
+    padding: 10px 15px;
+    color: inherit;
+    color: var(--bs-body-content-color);
+
+  &::placeholder {
+    color: inherit;
+  }
+  &:focus{
+    border: 1px solid var(--wpstream-line-color);
+  }
+}
+
+.password_holder {
+  position: relative;
+}
+
+.show_hide_password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.show_hide_password.hide {
+  .icon-hide {
+    display: none;
+  }
+}
+
+.show_hide_password.show {
+  .icon-show {
+    display: none;
+  }
+}
+
+.wpstream-theme_forgot_pass_link_wrap {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.login_register_forgot_wrapper .wpstream_submit_button {
+  margin-top: 16px;
+  border: none;
+  width: 100%;
+  border-radius: 24px;
+  padding: 12px 24px 12px 24px;
+  color: #F1F1F1;
+  background: var(--add-to-cart-button-normal);
+  transition: 300ms ease;
+
+  &:hover {
+    background: var(--add-to-cart-button-hover);
+  }
+}
+
+.wpstream-theme_user_terms_register {
+  top: 2px;
+  margin-right: 6px;
+}
+
+.wpstream-offcanvas-btn-close {
+  background: none;
+  width: auto;
+  height: auto;
+  padding: 0;
+}
+
+.wpstream-theme_register_alert,
+.wpstream-theme_forgot_alert,
+.wpstream-theme_login_alert {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 16px;
+}
+
+.account-salution {
+  padding-top: 60px;
+}
+
+.account-salution .h2{
+  text-align: center;
+  margin: 15px 0px 5px 0px;
+}
+
+.account-salution-description {
+    padding: 12px 24px;
+    background-color:var(--wpstream-account-salution-description);
+    margin-bottom: 5px;
+}
+
+.account-salution-user-image-wrapper {
+  display: flex;
+  justify-content: center;
+
+  img {
+    width: 96px;
+    border-radius: 50%;
+  }
+}
+
+
+#secondary{
+  .wp-block-search__input,
+  .widget_product_search .form-control,
+  .widget_search  .form-control{
+    background-color: transparent;
+    border-right: none;
+    border: 1px solid var(--wpstream-line-color) 
+  }
+
+  .wp-block-search__input{
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+  .wp-block-search__button.wp-element-button{
+    margin-left: 0px;
+  }
+
+} 
+
+.wpstream-account-navigation-links a {
+  padding: 10px 20px;
+  transition: 300ms ease;
+  display: flex;
+  align-items: center;
+  -moz-column-gap: 10px;
+  column-gap: 10px;
+  flex-direction: row;
+  align-content: center;
+  justify-content: flex-start;
+
+  &:hover {
+    color: var(--wpstream_theme_menu_font_color_hover, var(--argintinian-blue));
+    background-color: var(--wpstream_theme_menu_back_color_hover, transparent);
+    border-left: 4px solid var(--argintinian-blue);
+  }
+}
+
+.wpstream-account-navigation-links a.current-item {
+  border-left: 4px solid var(--argintinian-blue);
+}
+
+.account-salution-logout-link-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.account-salution-logout-link {
+  color: #60afff;
+  display: inline-block;
+}
+
+//USER DASHBOARD
+.page-template-wpstream-theme-dashboard {
+  .site {
+    padding-top: 0;
+  }
+
+  .wpstream_section {
+    margin: 0;
+  }
+}
+
+.wpstream-dashboard-header-logo-wrapper {
+  padding: 12px 25px;
+}
+
+.wpstream_theme_dashboard_menu_container {
+
+}
